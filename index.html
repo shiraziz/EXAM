@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>EXAMEN TP Réseau</title>
+
+<p>Date: 17/04/2026<br>Réalisé par: SHIRAZ OUERTANI</p>
+
+<style>
+body { font-family: Arial; background:#f4f6f8; margin:0; }
+.container { max-width:900px; margin:40px auto; background:white; padding:30px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1);}
+h1{text-align:center;color:#2c3e50;}
+h2{color:#34495e;border-bottom:2px solid #ddd;padding-bottom:5px;}
+img{max-width:100%;display:block;margin:20px auto;border-radius:10px;}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>EXAMEN TP RÉSEAU – SWITCH SECURITY</h1>
+
+<h2>Objectif</h2>
+<p>Partie 1: Configuration de la sécurité des ports<br>
+Partie 2: Vérification de la sécurité des ports</p>
+
+<h2>Topologie</h2>
+<img src="images/topologie.png" alt="Topologie réseau">
+
+<h2>Table d'adressage</h2>
+<style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            font-family: Arial, sans-serif;
+        }
+        th, td {
+            border: 1px solid #888;
+            padding: 12px 20px;
+            text-align: left;
+        }
+        th {
+            background-color: #e0e0e0;
+            font-weight: bold;
+        }
+        td {
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>Périphérique</th>
+                <th>Interface</th>
+                <th>VLAN</th>
+                <th>Adresse IP</th>
+                <th>Masque de sous-réseau</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>PC1</td>
+                <td>Fa0/1</td>
+                <td>10</td>
+                <td>192.168.10.1 /24</td>
+                <td>255.255.255.0</td>
+            </tr>
+            <tr>
+                <td>PC2</td>
+                <td>Fa0/2</td>
+                <td>20</td>
+                <td>192.168.20.1 /24</td>
+                <td>255.255.255.0</td>
+            </tr>
+        </tbody>
+    </table>
+
+<h2>Travail demandé</h2>
+<ol>
+<li>Créer VLAN 10 (Direction) et VLAN 20 (IT)</li>
+<li>Configurer les ports :
+<ul>
+<li>Fa0/1 → VLAN 10</li>
+<li>Fa0/2 → VLAN 20</li>
+</ul>
+</li>
+<li>Configurer Port Security sur Fa0/1 :
+<ul>
+<li>maximum 1</li>
+<li>mac-address sticky</li>
+<li>violation shutdown</li>
+</ul>
+</li>
+<li>Configurer la sécurité du switch :
+<ul>
+<li>mot de passe console</li>
+<li>enable secret</li>
+</ul>
+</li>
+<li>Tester et expliquer le comportement après remplacement du PC</li>
+</ol>
+
+</div>
+</body>
+</html>
